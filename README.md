@@ -5,13 +5,15 @@
 We refute Sheffield and Xi’s Conjecture 1 (arXiv:2507.14473v1, §1.1): the icosahedral graph has local counts (5,5), which no abelian Cayley graph realizes. Every connected Cayley realization of (5,5) is the icosahedral graph on A4. A related estimate for sets nearly closed under multiplication extends to arbitrary finite groups, giving a restriction on Cayley neighborhood counts.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24637600](https://doi.org/10.5281/zenodo.24637600)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24637599](https://doi.org/10.5281/zenodo.24637599)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [sheffield-xi-2025-conjecture-1](https://mathesis-omega-research.apps.chrono-ai.fun/papers/sheffield-xi-2025-conjecture-1?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Refuting Sheffield and Xi's conjecture on abelian Cayley realizations. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/sheffield-xi-2025-conjecture-1?version=2
+Haobo Ma, Wenlin Zhang (2026). Refuting Sheffield and Xi's conjecture on abelian Cayley realizations. Mathesis, version 2. https://doi.org/10.5281/zenodo.24637600
 
 ## Statement progress
 
