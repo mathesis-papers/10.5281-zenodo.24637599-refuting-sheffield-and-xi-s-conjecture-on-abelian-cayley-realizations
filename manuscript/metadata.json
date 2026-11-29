@@ -1,0 +1,23 @@
+{
+  "id": "sheffield-xi-2025-conjecture-1",
+  "revision": 2,
+  "problem_ids": [
+    "sheffield-xi-2025-conjecture-1"
+  ],
+  "topic": "Triangle-regular graphs and abelian Cayley graphs",
+  "title": "Refuting Sheffield and Xi's conjecture on abelian Cayley realizations",
+  "creators": [
+    {
+      "affiliation": "ChronoAI Pte Ltd, Singapore",
+      "name": "Haobo Ma"
+    },
+    {
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+      "name": "Wenlin Zhang"
+    }
+  ],
+  "abstract": "We refute Sheffield and Xi’s Conjecture 1 (arXiv:2507.14473v1, §1.1): the icosahedral graph has local counts (5,5), which no abelian Cayley graph realizes. Every connected Cayley realization of (5,5) is the icosahedral graph on A4. A related estimate for sets nearly closed under multiplication extends to arbitrary finite groups, giving a restriction on Cayley neighborhood counts.",
+  "summary": "The Lean declarations result, icosahedronWitness and noCayleyFive cover the finite conjecture, the two local counts and the abelian obstruction respectively. Written proofs classify the connected Cayley realizations of (5,5) and prove the nonabelian near-subgroup and neighborhood bounds. Finite checks verify both explicit descriptions and the displayed graph isomorphism.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/a2bcc4dad4c757df3fe82b6f2cf7c7c01cfc2ab4/D5/S3/Combinatorics/Graph/TriangleRegularity/SheffieldXiConjectureOne.lean"
+}

@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 70260,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "3040978d64e3e97bbddcf472e08fec7adffd9109e9618a0e2e89a2ff1b1a2805",
+      "sha256": "3040978d64e3e97bbddcf472e08fec7adffd9109e9618a0e2e89a2ff1b1a2805"
+    },
+    "source": {
+      "bytes": 9928,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "20288a95ed2b023d2a70aeae2cf5e51e0c46da1a1f1f939d96c0c5787e32cca3",
+      "sha256": "20288a95ed2b023d2a70aeae2cf5e51e0c46da1a1f1f939d96c0c5787e32cca3"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We refute Sheffield and Xi’s Conjecture 1 (arXiv:2507.14473v1, §1.1): the icosahedral graph has local counts (5,5), which no abelian Cayley graph realizes. Every connected Cayley realization of (5,5) is the icosahedral graph on A4. A related estimate for sets nearly closed under multiplication extends to arbitrary finite groups, giving a restriction on Cayley neighborhood counts.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "a2bcc4dad4c757df3fe82b6f2cf7c7c01cfc2ab4",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/a2bcc4dad4c757df3fe82b6f2cf7c7c01cfc2ab4/D5/S3/Combinatorics/Graph/TriangleRegularity/SheffieldXiConjectureOne.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 70260,
+      "sha256": "3040978d64e3e97bbddcf472e08fec7adffd9109e9618a0e2e89a2ff1b1a2805",
+      "url": "/api/v1/collected-papers/sheffield-xi-2025-conjecture-1/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-11-29T09:43:12.631208887Z",
+    "record": "sheffield-xi-2025-conjecture-1",
+    "repository_name": "sheffield-xi-2025-conjecture-1",
+    "source": {
+      "bytes": 9928,
+      "sha256": "20288a95ed2b023d2a70aeae2cf5e51e0c46da1a1f1f939d96c0c5787e32cca3",
+      "url": "/api/v1/collected-papers/sheffield-xi-2025-conjecture-1/files/source?version=2"
+    },
+    "title": "Refuting Sheffield and Xi's conjecture on abelian Cayley realizations",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-11-29T09:43:12.631208887Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "sheffield-xi-2025-conjecture-1"
+  }
+}

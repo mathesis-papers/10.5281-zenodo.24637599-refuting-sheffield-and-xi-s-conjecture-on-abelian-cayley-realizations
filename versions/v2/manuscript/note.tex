@@ -1,0 +1,306 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Refuting Sheffield and Xi's conjecture on abelian Cayley realizations},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Triangle-regular graphs; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Refuting Sheffield and Xi's conjecture\\ on abelian Cayley realizations}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{28 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We refute Sheffield and Xi's Conjecture~1 (arXiv:2507.14473v1, \S1.1
+\cite{sheffieldxi}): the
+icosahedral graph has five vertices and five edges in every open neighborhood,
+but no finite abelian Cayley graph has the same local counts. Oriented
+neighborhood edges correspond to ordered zero-sum triples in the connection
+set. Rotation would force exactly four nonzero elements killed by three, but
+those elements can supply only four triples, not the required ten. If
+commutativity is dropped, every connected Cayley realization of these
+local counts is the icosahedral graph on the alternating group on four
+letters.
+We also answer the related nonabelian near-subgroup question and extend
+the resulting bound on Cayley neighborhood counts.
+\end{abstract}
+
+\section{The conjecture}
+Call a finite nonempty simple graph $(r,c)$-triangle-regular if every open
+neighborhood contains $r$ vertices and induces $c$ unordered edges. The
+edges counted at a vertex correspond to the triangles containing it.
+Sheffield and Xi \cite[Conjecture~1 in \S1.1; see also \S4]{sheffieldxi}
+conjectured that whenever an $(r,c)$-triangle-regular graph exists, there is an
+$(r,c)$-triangle-regular Cayley graph on a finite abelian group.
+
+Caro and Mifsud \cite[Fig.~5 and Thm.~6]{caromifsud} give a planar
+$(5,5)$ example and exclude circulant realizations. Hak, Kozerenko,
+Lohvynov, and Yarosh \cite[\S4 and Appendix~A]{haketal} restate the abelian
+conjecture and identify the icosahedron as a $(5,5)$ example. The cyclic
+obstruction does not by itself rule out Cayley graphs on noncyclic abelian
+groups. Rotating zero-sum triples gives a congruence for all abelian groups;
+at degree five, the forced distribution of elements of order three turns
+the congruence into a contradiction.
+
+\begin{theorem}\label{thm:main}
+The icosahedral graph is $(5,5)$-triangle-regular. For any abelian group $A$
+and any five-element set $S\subseteq A$ with $S=-S$ and $0\notin S$, the
+neighborhood of $0$ in $\operatorname{Cay}(A,S)$ does not induce five
+edges. In particular, Sheffield and Xi's Conjecture~1 is false.
+\end{theorem}
+
+\section{The graph and the obstruction}
+\begin{proof}
+Write the twelve vertices of the icosahedral graph as two poles $p,q$ and two
+rings $u_i,v_i$ indexed by $i\in\mathbb Z/5\mathbb Z$. Join $p$ to every $u_i$
+and $q$ to every $v_i$. In each ring join consecutive vertices, and join $u_i$
+to $v_i$ and $v_{i-1}$. These are all the edges. The neighborhood of each pole
+is its ring, an induced $5$-cycle. The neighbors of $u_i$ induce the cycle
+\[
+  p,\ u_{i-1},\ v_{i-1},\ v_i,\ u_{i+1},\ p.
+\]
+There are no chords: the pole has no neighbors on the lower ring, the two
+upper-ring neighbors are not consecutive, and each upper-ring neighbor is
+adjacent to just the lower-ring neighbor next to it on the displayed cycle.
+The map interchanging $p,q$ and sending $u_i\leftrightarrow v_{-i}$ preserves
+the edge rules. Thus every lower-ring neighborhood is also an induced
+$5$-cycle.
+
+Now write the abelian group additively. Distinct vertices $x,y$ are adjacent
+in $\operatorname{Cay}(A,S)$ if and only if $y-x\in S$, so the open neighborhood
+of $0$ is $S$. Its oriented edges are in bijection with
+\[
+  \mathcal T=\{(a,b,c)\in S^3:a+b+c=0\},
+  \qquad (x,y)\longmapsto (x,y-x,-y).
+\]
+Indeed, the inverse sends $(a,b,c)$ to $(a,-c)$: the difference is $b$,
+which lies in $S$ and is nonzero. Suppose the induced neighborhood has five
+edges. Then $|\mathcal T|=10$.
+
+Cyclically rotating the coordinates gives orbits of size one or three.
+The fixed triples are $(a,a,a)$ with $a$ in $T=\{s\in S:3s=0\}$, so
+$|T|\equiv 10\equiv 1\pmod 3$. Negation pairs the elements of $T$ without
+fixed points: $a=-a$ and $3a=0$ would imply $a=0$. Thus $|T|$ is even,
+and since $|T|\leq 5$ it must be four. The unique element $e$ of $S\setminus T$
+satisfies $-e=e$, because negation preserves the complement of $T$ in $S$.
+If $e$ occurs an odd number of times in a zero-sum triple, multiplying the
+sum by three gives $3e\ne 0$, a contradiction. If $e$ occurs twice,
+$2e=0$ forces the remaining entry to be zero, also impossible. Therefore
+every zero-sum triple lies in $T^3$.
+
+If two entries of such a triple equal $a$, the third is $-2a=a$.
+If all three entries are distinct, they include an opposite pair since $T$
+consists of two opposite pairs. The remaining entry would be zero. Hence the
+only triples are the four diagonal triples, contradicting $|\mathcal T|=10$.
+The argument does not restrict the order of $A$ or require $S$ to generate
+it. In particular it excludes all finite abelian Cayley realizations of
+the pair realized by the icosahedral graph.
+\end{proof}
+
+\section{What changes without commutativity}
+For a group $G$ written multiplicatively, take $S=S^{-1}\subseteq G\setminus\{1\}$.
+In $\operatorname{Cay}(G,S)$, adjacency is $x^{-1}y\in S$, so left
+multiplication preserves edges and the open neighborhood of $1$ is $S$.
+An oriented edge $(x,y)$ in this neighborhood corresponds to
+$(x,x^{-1}y,y^{-1})$, with inverse $(a,b,d)\mapsto(a,d^{-1})$. Thus $c$
+neighborhood edges give $2c$ ordered triples with product $1$.
+
+\begin{corollary}\label{cor:nonabelian}
+The icosahedral graph has a Cayley realization on $A_4$, the group of
+even permutations of four letters. In every Cayley realization of $(5,5)$,
+each connected component is isomorphic to that graph, and the subgroup
+generated by the connection set is isomorphic to $A_4$.
+\end{corollary}
+Billington \cite[Lemma~5.2.17]{billington} determined the Cayley
+representations of the icosahedron itself. Here only the two local counts
+are assumed; they force the graph as well as the group.
+\begin{proof}
+Suppose $|S|=5$ and $c\equiv2\pmod 3$. Rotation still preserves the
+product-one condition, and its fixed triples are indexed by the elements
+of order three. Their number is even by inversion and congruent to
+$2c\equiv1\pmod3$, hence is four. Write
+$S=\{a,a^{-1},b,b^{-1},t\}$ with $t$ an involution, where $a$ and $b$
+have order three and generate distinct cyclic subgroups. The only
+product-one triples not containing $t$ are the four diagonal ones:
+if both subgroups occur, rotation places the two entries from the same
+subgroup consecutively, forcing the third into that subgroup. Three entries
+from one subgroup have product $1$ only when all three agree.
+A triple cannot contain $t$ at least twice, since two successive copies
+cancel and $t^3=t\ne1$.
+
+If a triple contains $t$, its other entries are from different cyclic
+subgroups (a single subgroup has no involution). By relabeling or replacing
+the generators by inverses, we may assume $ab=t$. Of the four possible
+products $a^{\pm1}b^{\pm1}$, changing just one exponent cannot give $t$
+again by cancellation, and changing both would give $ba=t$ by inversion.
+The latter implies $ab=ba$, which would give $(ab)^3=1$, impossible for an
+involution. So the only ordered pairs with product $t$ are $(a,b)$ and
+$(b^{-1},a^{-1})$: the reverse-order products are the inverses of the
+four forward-order products. Each pair gives three rotated triples, for
+ten triples in total. If no such pair exists, there are just four triples.
+Consequently $c$ is either $2$ or $5$.
+
+In the case $c=5$, put $u=ata^{-1}$ and $v=a^2ta^{-2}$. Substituting
+$b=a^{-1}t$ into $b^3=1$ gives $vut=1$ (expand using $a^3=1$).
+Therefore $vu=t=uv$. The three involutions are distinct: an equality of
+any two would force the third to be the identity. Thus $\{1,t,u,v\}$ is a
+Klein four subgroup; conjugation by $a$ cycles its three nonidentity
+elements. The group generated by $S$ consists of this subgroup and its
+two cosets by $a$ and $a^2$, since $b=a^{-1}t$ and $a$ normalizes the
+subgroup. The same multiplication rules hold in $A_4$ for
+$a=(123)$ and $t=(13)(24)$: conjugation by $a$ cycles the three double
+transpositions. Matching the generators identifies the connection set
+as well, since $b=a^{-1}t$. With composition from right to left, these
+permutations give $b=(124)$. The connected component of $1$ is the
+subgroup generated by $S$; the other components are its left cosets
+and are isomorphic by left multiplication.
+
+To identify the Cayley graph with the two-ring graph, assign the poles
+$p,q$ the permutations $1234,2143$ in one-line notation, where the
+$j$th digit is the image of $j$. Assign the rings as follows:
+\[
+\begin{array}{c|ccccc}
+i&0&1&2&3&4\\\hline
+u_i&2314&3124&2431&4132&3412\\
+v_i&1423&4321&3241&1342&4213
+\end{array}
+\]
+The $u_i$ are exactly the elements of $S$. Multiplying the listed
+permutations on the right by each of $(123),(132),(124),(142),(13)(24)$
+gives the following neighbor lists: $p$ gives the upper ring, $q$ the
+lower ring, $u_i$ gives $p,u_{i-1},u_{i+1},v_{i-1},v_i$, and $v_i$ gives
+$q,v_{i-1},v_{i+1},u_i,u_{i+1}$. These are the two-ring adjacency rules.
+\end{proof}
+
+\section{Near closure in arbitrary groups}
+Sheffield and Xi ask after the proof of Lemma~1 in \S4.2 whether that
+lemma also holds for nonabelian groups \cite{sheffieldxi}. The answer is
+yes. We give a direct argument for sets; the stability of distributions
+under self-convolution was studied by Ben-Or, Coppersmith, Luby and
+Rubinfeld \cite{benor}.
+
+\begin{proposition}\label{prop:subgroup}
+Let $G$ be a finite group and $S\subseteq G$ a nonempty set. If two
+independent uniform elements of $S$ multiply to an element of $S$ with
+probability at least $1-\varepsilon$, where $\varepsilon\geq0$, there
+exists a subgroup $H\leq G$ with
+\[
+ |H\cap S|\geq (1-64\varepsilon)|S|,\qquad
+ |H|\leq (1+64\varepsilon)|S|.
+\]
+\end{proposition}
+\begin{proof}
+Put $n=|S|$ and $d(g)=|gS\mathbin{\triangle}S|/(2n)$, where
+$\triangle$ denotes symmetric difference. This gives $d(g^{-1})=d(g)$
+and $d(gh)\leq d(g)+d(h)$ by left translation and the triangle inequality.
+The mean of $d(s)$ for $s\in S$ is at most $\varepsilon$. If
+$\varepsilon>1/64$, take $H=\{1\}$. Otherwise put
+$B=\{s\in S:d(s)\leq 8\varepsilon\}$; at most $n/8$ elements of $S$
+are outside $B$ (none if $\varepsilon=0$). If $d(g)<3/4$, then
+$|gS\cap S|>n/4$, so removing $g(S\setminus B)$ and $S\setminus B$
+still leaves a point in $gB\cap B$. Writing $g=ab^{-1}$ with $a,b\in B$
+gives $d(g)\leq16\varepsilon$.
+
+Thus $H=\{g:d(g)\leq16\varepsilon\}$ is a subgroup: products of two
+members have $d\leq32\varepsilon\leq 1/2<3/4$, and inversion preserves
+$d$. Each $s\in S\setminus H$ has $d(s)\geq3/4$, hence
+$|S\setminus H|\leq 4\varepsilon n/3$. Also
+$\sum_{g\in G}|gS\cap S|=n^2$, since a pair $a,b\in S$ determines a
+unique $g=ab^{-1}$. For $g\in H$ the summand is at least
+$(1-16\varepsilon)n$. It follows that $|H|\leq n/(1-16\varepsilon)$,
+which is at most $(1+64\varepsilon)n$.
+\end{proof}
+
+\begin{corollary}\label{cor:bound}
+If a Cayley graph on a finite group has local counts $(r,c)$ with $r\geq1$,
+then there is an integer $x\geq0$ with $x+1\leq256(r^2-2c)/r$ and
+\[
+ 0\leq c-\left(\binom r2-\frac{rx}{2}\right)\leq 2x^2.
+\]
+In particular, the bound of Sheffield and Xi's Theorem~4 holds for
+arbitrary finite groups, with the central expression interpreted in
+doubled counts when $rx$ is odd.
+\end{corollary}
+\begin{proof}
+By the product-one triple correspondence there are $2c$ ordered pairs
+$(a,b)\in S^2$ with $ab\in S$. Apply Proposition~\ref{prop:subgroup}
+with $\varepsilon=1-2c/r^2$. Set $m=|H|$,
+$\alpha=|S\setminus H|$ and $\beta=|H\setminus S|$. Then
+$m=r-\alpha+\beta$, $\alpha\leq64\varepsilon r$ and
+$\beta\leq128\varepsilon r$. Among the $m^2$ pairs in $H^2$, each
+of the three conditions $a,b,ab\in H\setminus S$ separately holds for
+$m\beta$ pairs; each pair of conditions holds for $\beta^2$ pairs,
+since any two entries of $(a,b,ab)$ determine the third. Inclusion--exclusion
+therefore counts the pairs for which all three entries are in $H\cap S$
+as $m^2-3m\beta+E$, where $2\beta^2\leq E\leq3\beta^2$.
+In every remaining pair counted by $2c$, at least two entries of
+$(a,b,ab)$ lie in $S\setminus H$. There are at most $3\alpha^2$ such pairs.
+Substitution gives
+\[
+ 0\leq 2c-\bigl(r^2-(2\alpha+\beta)r\bigr)
+ \leq 4\alpha^2+\alpha\beta+\beta^2\leq (2\alpha+\beta)^2.
+\]
+Take $x=2\alpha+\beta-1$, which is nonnegative since $1\in H\setminus S$.
+For $x\geq1$, $(x+1)^2/2\leq2x^2$. If $x=0$, then $S=H\setminus\{1\}$,
+so each neighborhood is complete and the difference is zero.
+\end{proof}
+
+\paragraph{Verification.}
+In the \href{https://github.com/the-omega-institute/trureturing/blob/a2bcc4dad4c757df3fe82b6f2cf7c7c01cfc2ab4/D5/S3/Combinatorics/Graph/TriangleRegularity/SheffieldXiConjectureOne.lean}{Lean file},
+\texttt{result} proves the negation of Conjecture~1 as stated for finite
+nonempty simple graphs and finite abelian Cayley graphs.
+\texttt{icosahedronWitness} certifies the two counts at all twelve vertices;
+\texttt{noCayleyFive} proves the obstruction for a finite connection set in
+an arbitrary abelian group. The stronger description of the neighborhoods as
+induced $5$-cycles and the results in Sections 3 and 4 are written proofs.
+The accompanying finite checks count the neighborhood edges in both
+explicit graphs and check the displayed isomorphism.
+
+\paragraph{Scope.}
+The nonabelian classification is not posed in the source. The count in
+its proof also excludes $(5,8)$ for Cayley graphs; Caro and Mifsud
+\cite[Prop.~14]{caromifsud} already excluded this pair for all graphs.
+The example does not decide the universal realization question for
+arbitrary groups. The quantitative restriction concerns Cayley graphs,
+not all triangle-regular graphs.
+
+\begin{thebibliography}{9}
+\bibitem{sheffieldxi} N.~S. Sheffield and Z. Xi,
+\emph{Graphs With the Same Edge Count in Each Neighborhood} (2025),
+\href{https://arxiv.org/html/2507.14473v1#Thmconj1}{arXiv:2507.14473v1}.
+\bibitem{caromifsud} Y. Caro and X. Mifsud,
+\emph{On $(r,c)$-constant, planar and circulant graphs},
+Discuss. Math. Graph Theory \textbf{45} (2025), no.~2, 707--723.
+\href{https://doi.org/10.7151/dmgt.2551}{doi:10.7151/dmgt.2551}.
+\bibitem{haketal} A. Hak, S. Kozerenko, D. Lohvynov, and Y. Yarosh,
+\emph{Regular $K_3$-regular graphs} (2026),
+\href{https://arxiv.org/abs/2602.23517v2}{arXiv:2602.23517v2}.
+\bibitem{billington} S. Billington, \emph{Topics in hyperbolic groups},
+PhD thesis, University of Warwick (1999), Lemma~5.2.17, p.~129.
+\href{https://wrap.warwick.ac.uk/id/eprint/110993/}{Warwick Research Archive}.
+\bibitem{benor} M. Ben-Or, D. Coppersmith, M. Luby and R. Rubinfeld,
+\emph{Non-Abelian homomorphism testing, and distributions close to their
+self-convolutions}, APPROX--RANDOM (2004), 273--285.
+\href{https://doi.org/10.1007/978-3-540-27821-4_25}{doi:10.1007/978-3-540-27821-4\_25}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative
+Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

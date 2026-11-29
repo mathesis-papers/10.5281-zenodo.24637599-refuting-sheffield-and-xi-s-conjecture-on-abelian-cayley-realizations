@@ -1,0 +1,30 @@
+Icosahedral graph: vertex, neighbors, induced edges
+p               5              5
+q               5              5
+u0              5              5
+u1              5              5
+u2              5              5
+u3              5              5
+u4              5              5
+v0              5              5
+v1              5              5
+v2              5              5
+v3              5              5
+v4              5              5
+All 12 vertices have local counts (5, 5).
+
+A4 Cayley graph: vertex (one-line notation), neighbors, induced edges
+1234            5              5
+1342            5              5
+1423            5              5
+2143            5              5
+2314            5              5
+2431            5              5
+3124            5              5
+3241            5              5
+3412            5              5
+4132            5              5
+4213            5              5
+4321            5              5
+The graph is connected and all 12 vertices have local counts (5, 5).
+The displayed bijection preserves adjacency and nonadjacency.
